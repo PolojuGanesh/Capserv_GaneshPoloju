@@ -1,0 +1,163 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  color: #222;
+}
+
+body.dark {
+  background: #121212;
+  color: #fff;
+}
+
+/* AUTH PAGES */
+.auth-box {
+  width: 100%;
+  max-width: 360px;
+  margin: 80px auto;
+  background: #fff;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+body.dark .auth-box {
+  background: #1e1e1e;
+}
+
+.auth-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.auth-box button {
+  width: 100%;
+  padding: 10px;
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.auth-box button:hover {
+  background: #155fa0;
+}
+
+/* DASHBOARD */
+.dashboard {
+  padding: 20px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.topbar button {
+  background: #e53935;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.topbar button:hover {
+  opacity: 0.9;
+}
+
+.dashboard input {
+  padding: 8px;
+  margin-bottom: 12px;
+  width: 240px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+body.dark table {
+  background: #1e1e1e;
+}
+
+th,
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  cursor: pointer;
+  background: #f1f1f1;
+}
+
+body.dark th {
+  background: #2a2a2a;
+}
+
+tr:hover {
+  background: #f9f9f9;
+}
+
+body.dark tr:hover {
+  background: #2f2f2f;
+}
+
+/* PAGINATION */
+.pagination {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.pagination button {
+  padding: 6px 10px;
+  border: none;
+  background: #1976d2;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.pagination button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+/* DARK MODE BUTTON */
+button {
+  margin-left: 6px;
+}
+
+css body.dark {
+  background: #121212;
+  color: #fff;
+}
+button {
+  margin: 5px;
+  padding: 6px 12px;
+}
